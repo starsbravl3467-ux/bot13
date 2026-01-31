@@ -1,0 +1,21 @@
+{
+  "buildCommand": "pip install -r requirements.txt",
+  "framework": "python",
+  "functions": {
+    "api/bot.py": {
+      "maxDuration": 300,
+      "memory": 1024
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/bot",
+      "dest": "api/bot.py",
+      "methods": ["POST", "GET"]
+    },
+    {
+      "src": "/health",
+      "dest": "api/bot.py"
+    }
+  ]
+}
